@@ -2,15 +2,15 @@ about:
   description: "Tencent Cloud API 3.0 Command Line Interface"
   license: Apache-2.0
   homepage: 
-  head: aef51e0
+  head: 0dba4d5
   archived: false
   latestVersion: "3.0.13.1"
   latestRelease: "3.0.13.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T23:23:20Z
+  collectedAt: 2026-12-04T01:32:04Z
 timeline:
   created: 2018-04-24
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-03
   lastVersion: 2018-07-02
   lastRelease: 2018-07-02
   lastPrerelease: 
@@ -23,78 +23,78 @@ popularity:
   pullRequest: 103
   issue: 41
 language:
-  Python: 55322923
+  Python: 55760376
   Dockerfile: 82
-totalBytes: 55323005
+totalBytes: 55760458
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 0
     mergedPR: 1
     openPR: 1
     closedIssue: 0
     openIssue: 0
-    commit: 18
+    commit: 0
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 0
     mergedPR: 3
     openPR: 2
     closedIssue: 0
     openIssue: 1
-    commit: 38
+    commit: 0
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 0
     mergedPR: 4
     openPR: 3
     closedIssue: 0
     openIssue: 1
-    commit: 55
+    commit: 0
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 0
     mergedPR: 8
     openPR: 4
     closedIssue: 1
     openIssue: 4
-    commit: 116
+    commit: 0
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 0
     mergedPR: 13
     openPR: 8
     closedIssue: 1
     openIssue: 5
-    commit: 217
+    commit: 0
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 0
     mergedPR: 21
     openPR: 10
     closedIssue: 3
     openIssue: 6
-    commit: 423
+    commit: 424
 total:
   release: 1
   mergedPR: 71
   openPR: 11
   closedIssue: 32
   openIssue: 9
-  commit: 1736
+  commit: 1738
 ---
 path: /home/runner/.x-repo/github.com/TencentCloud/tencentcloud-cli
-collectedAt: 2026-12-02T23:25:14Z
+collectedAt: 2026-12-04T01:34:04Z
 loc:
   Json:
-    code: 2625306
+    code: 2650891
     comments: 0
     blanks: 0
     files: 602
   Python:
-    code: 939353
+    code: 946613
     comments: 1885
-    blanks: 60709
+    blanks: 61105
     files: 655
   Autoconf:
     code: 531
@@ -118,19 +118,19 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 823000
-    blanks: 220128
-    files: 18565
+    comments: 827661
+    blanks: 221412
+    files: 18697
   ReStructuredText:
     code: 0
     comments: 0
     blanks: 0
     files: 2
 total:
-  code: 3565546
-  comments: 824978
-  blanks: 280908
-  files: 19829
+  code: 3598391
+  comments: 829639
+  blanks: 282588
+  files: 19961
 ---
 date: "2026-11-30"
 repo:

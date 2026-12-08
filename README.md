@@ -14,12 +14,12 @@ x install tencentcloud-cli
 
 ## Code insight
 
-Total: **3,598,095** lines of code across **1261** files in the top 5 languages.
+Total: **3,602,387** lines of code across **1261** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 2,650,891 | 0 | 0 | 602 |
-| Python | 946,613 | 1,885 | 61,105 | 655 |
+| Json | 2,654,578 | 0 | 0 | 602 |
+| Python | 947,218 | 1,885 | 61,138 | 655 |
 | Autoconf | 531 | 0 | 0 | 2 |
 | Toml | 34 | 0 | 4 | 1 |
 | Ini | 23 | 0 | 3 | 1 |
@@ -42,26 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.0.13.1` (2018-07-02)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-07
 
 ## Popularity
 
-- **Stars**: 140 · **Forks**: 33 · **Open issues**: 41 · **Contributors**: 16
+- **Stars**: 141 · **Forks**: 33 · **Open issues**: 41 · **Contributors**: 16
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 71 · **Open PRs**: 11 · **Closed issues**: 32 · **Open issues**: 9 · **Commits**: 1738
+- **Releases**: 1 · **Merged PRs**: 71 · **Open PRs**: 11 · **Closed issues**: 32 · **Open issues**: 9 · **Commits**: 1740
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 1 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 3 | 2 | 0 | 1 | 0 |
-| 90d | 2026-09-07 | 0 | 4 | 3 | 0 | 1 | 0 |
-| last180d | 2026-06-09 | 0 | 8 | 4 | 1 | 4 | 0 |
-| 360d | 2025-12-11 | 0 | 13 | 8 | 1 | 5 | 0 |
-| last720d | 2024-12-16 | 0 | 21 | 10 | 3 | 6 | 423 |
+| 30d | 2026-11-08 | 0 | 1 | 0 | 0 | 0 | 18 |
+| last60d | 2026-10-09 | 0 | 3 | 2 | 0 | 1 | 40 |
+| 90d | 2026-09-09 | 0 | 4 | 3 | 0 | 1 | 53 |
+| last180d | 2026-06-11 | 0 | 7 | 4 | 1 | 4 | 116 |
+| 360d | 2025-12-13 | 0 | 13 | 8 | 1 | 5 | 218 |
+| last720d | 2024-12-18 | 0 | 21 | 10 | 3 | 6 | 424 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for tencentcloud-cli lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:37:55Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:26:37Z._

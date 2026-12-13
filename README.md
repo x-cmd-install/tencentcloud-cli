@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 141 · **Forks**: 33 · **Open issues**: 41 · **Contributors**: 16
+- **Stars**: 141 · **Forks**: 34 · **Open issues**: 41 · **Contributors**: 16
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 71 · **Open PRs**: 11 · **Closed issues**: 32 · **Open issues**: 9 · **Commits**: 1742
+- **Releases**: 1 · **Merged PRs**: 71 · **Open PRs**: 12 · **Closed issues**: 32 · **Open issues**: 9 · **Commits**: 1742
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 1 | 0 | 0 | 0 | 20 |
-| last60d | 2026-10-13 | 0 | 3 | 2 | 0 | 1 | 42 |
-| 90d | 2026-09-13 | 0 | 4 | 3 | 0 | 1 | 55 |
-| last180d | 2026-06-15 | 0 | 7 | 4 | 1 | 4 | 118 |
-| 360d | 2025-12-17 | 0 | 13 | 8 | 1 | 5 | 220 |
-| last720d | 2024-12-22 | 0 | 21 | 10 | 3 | 6 | 424 |
+| 30d | 2026-11-13 | 0 | 1 | 1 | 0 | 0 | 18 |
+| last60d | 2026-10-14 | 0 | 2 | 2 | 0 | 1 | 38 |
+| 90d | 2026-09-14 | 0 | 4 | 4 | 0 | 1 | 53 |
+| last180d | 2026-06-16 | 0 | 7 | 5 | 1 | 4 | 114 |
+| 360d | 2025-12-18 | 0 | 13 | 9 | 1 | 5 | 214 |
+| last720d | 2024-12-23 | 0 | 21 | 11 | 3 | 6 | 424 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for tencentcloud-cli lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:12:35Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:30:26Z._

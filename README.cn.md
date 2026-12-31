@@ -14,23 +14,23 @@ x install tencentcloud-cli
 
 ## 代码洞察
 
-合计: **3,695,450** 行代码（覆盖前 5 种语言、共 **1269** 个文件）。
+合计: **3,698,563** 行代码（覆盖前 5 种语言、共 **1269** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Json | 2,726,041 | 0 | 0 | 606 |
-| Python | 968,818 | 1,901 | 62,429 | 659 |
+| Json | 2,728,109 | 0 | 0 | 606 |
+| Python | 969,863 | 1,901 | 62,486 | 659 |
 | Autoconf | 531 | 0 | 0 | 2 |
 | Toml | 34 | 0 | 4 | 1 |
 | Ini | 23 | 0 | 3 | 1 |
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4.8 / 10**
+总评分: **4.6 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (1/10) — Found 3/30 approved changesets -- score normalized to 1
+- **Code-Review** (0/10) — Found 2/30 approved changesets -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -42,7 +42,7 @@ x install tencentcloud-cli
 ## 发布
 
 - **最新版本**: `3.0.13.1` (2018-07-02)
-- **最近提交**: 2026-12-29
+- **最近提交**: 2026-12-30
 
 ## 流行度
 
@@ -50,18 +50,18 @@ x install tencentcloud-cli
 
 ## 累计统计
 
-- **发布数**: 1 · **已合并 PR**: 72 · **开放 PR**: 12 · **已关闭 issue**: 32 · **开放 issue**: 9 · **提交数**: 1756
+- **发布数**: 1 · **已合并 PR**: 72 · **开放 PR**: 12 · **已关闭 issue**: 32 · **开放 issue**: 9 · **提交数**: 1757
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 1 | 3 | 0 | 0 | 19 |
-| last60d | 2026-10-31 | 0 | 2 | 3 | 0 | 0 | 41 |
-| 90d | 2026-10-01 | 0 | 4 | 3 | 0 | 1 | 59 |
-| last180d | 2026-07-03 | 0 | 8 | 5 | 1 | 4 | 116 |
-| 360d | 2026-01-04 | 0 | 14 | 9 | 1 | 5 | 219 |
-| last720d | 2025-01-09 | 0 | 22 | 11 | 3 | 6 | 427 |
+| 30d | 2026-12-01 | 0 | 1 | 3 | 0 | 0 | 20 |
+| last60d | 2026-11-01 | 0 | 2 | 3 | 0 | 0 | 42 |
+| 90d | 2026-10-02 | 0 | 4 | 3 | 0 | 1 | 60 |
+| last180d | 2026-07-04 | 0 | 8 | 5 | 1 | 4 | 117 |
+| 360d | 2026-01-05 | 0 | 14 | 9 | 1 | 5 | 220 |
+| last720d | 2025-01-10 | 0 | 22 | 11 | 3 | 6 | 427 |
 
 ## 改进这些数据
 
@@ -72,4 +72,4 @@ tencentcloud-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T06:17:36Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T06:15:34Z._
